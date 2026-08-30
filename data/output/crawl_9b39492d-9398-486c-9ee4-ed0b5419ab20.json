@@ -1,0 +1,2112 @@
+{
+  "job_id": "9b39492d-9398-486c-9ee4-ed0b5419ab20",
+  "target_url": "https://www.albertaarcticaceshockey.com/",
+  "status": "completed",
+  "metrics": {
+    "pages_scraped": 20,
+    "pages_queued": 6,
+    "images_downloaded": 33,
+    "links_found": 257,
+    "errors_count": 0,
+    "duration_seconds": 54.95
+  },
+  "pages": [
+    {
+      "url": "https://www.albertaarcticaceshockey.com/",
+      "status_code": 200,
+      "title": "Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Alberta Arctic Aces Hockey"
+        },
+        {
+          "level": 2,
+          "text": "Beyond the rink"
+        },
+        {
+          "level": 1,
+          "text": "Services"
+        },
+        {
+          "level": 3,
+          "text": "Development/Camps"
+        },
+        {
+          "level": 3,
+          "text": "Spring Hockey"
+        },
+        {
+          "level": 3,
+          "text": "Winter  Hockey"
+        }
+      ],
+      "paragraphs": [
+        "This is where our hockey journey begins. Get to know Alberta Arctic Aces Hockey and what we do, and how we're committed to quality hockey instruction and great service. Join us as we grow and succeed together in developing young hockey talent in Edmonton and area. We're glad you're here to be a part of our story.",
+        "Information about Alberta Arctic Aces Hockey",
+        "The Alberta Arctic Aces are a competitive hockey organization dedicated to developing young athletes through high-level coaching, skill-focused training, and a strong team culture. Based in Alberta, we offer spring and winter teams, development sessions, and camps for players who are passionate about the game and ready to elevate their performance — on and off the ice.",
+        "Join us for high-energy, skill-focused development sessions and seasonal camps designed for players of all levels. From power skating and puck control to game IQ and position-specific training, our programs help athletes grow both on and off the ice.",
+        "Stay sharp, build confidence, and have fun doing it — the Aces way.",
+        "Spring Hockey is a great way for players to stay sharp, develop new skills, and enjoy a more relaxed, fast-paced version of the game. With a focus on skill development, creativity, and fun, spring hockey provides a fresh environment outside the traditional winter season.",
+        "—perfect for trying new positions, making new teammates, and building confidence on the ice.",
+        "Winter Hockey is the heart of the season—competitive, structured, and full of team spirit. It’s where players grow through regular practices, league games, and tournaments, all while building strong bonds with teammates. With a focus on teamwork, discipline, and long-term development, winter hockey is where passion meets performance."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/4-standard.jpg",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\bf0ba56b9935faf35372b318ef6d9cf3704c4fd6ac6516df88bc1b45d285d593.jpg",
+          "size_bytes": 13127
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/logo_albertaarcticaces-standard-jspdhr.png",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\30850cb8a2328bb9f271cf47ddff19610926f8b43abd010d5b239e6f5e4959b1.png",
+          "size_bytes": 235281
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0733-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\31714b080400a3a85e0475db7df7bec4fbae70c9e5f9630bfd2dbdcf93336994.jpg",
+          "size_bytes": 167081
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/25-solo-1-010-s01_img_4231-b-high.jpg?enable-io=true&enable=upscale&crop=1%3A1%2Coffset-y24&width=800",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\4cbac3fc14b25849e74e3f310441331d1a6830435a60dda7781d4b048abea6c9.jpg",
+          "size_bytes": 178150
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/25-solo-1-010-007_img_4211-b-high.jpg?enable-io=true&enable=upscale&crop=1%3A1%2Coffset-y21&width=800",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\e93047b06e2c441de7db1010f082f39760be12e6a54584ce2c130f4738218b3c.jpg",
+          "size_bytes": 180668
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:42.866107"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/cart",
+      "status_code": 200,
+      "title": "Cart",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Cart"
+        }
+      ],
+      "paragraphs": [
+        "Your cart is empty."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:47.545587"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/services",
+      "status_code": 200,
+      "title": "Services | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Beyond the ordinary"
+        },
+        {
+          "level": 1,
+          "text": "Development/Camps"
+        },
+        {
+          "level": 1,
+          "text": "Spring Hockey"
+        },
+        {
+          "level": 3,
+          "text": "🔹 What’s Included:"
+        },
+        {
+          "level": 3,
+          "text": "🧊 Divisions:"
+        },
+        {
+          "level": 3,
+          "text": "💡 Why Join Spring Hockey?"
+        },
+        {
+          "level": 1,
+          "text": "Winter Hockey"
+        },
+        {
+          "level": 3,
+          "text": "🔹 What’s Included:"
+        },
+        {
+          "level": 3,
+          "text": "🏒 Who Is It For?"
+        }
+      ],
+      "paragraphs": [
+        "This is where our journey begins. Get to know our business and what we do, and how we're committed to quality and great service. Join us as we grow and succeed together. We're glad you're here to be a part of our story.",
+        "🏒 Hockey Development Sessions & Camps 🧊",
+        "At Alberta Arctic Aces, we are committed to developing well-rounded, confident, and skilled hockey players through our top-tier Development Sessions and Camps.",
+        "Whether your player is just starting their hockey journey or looking to elevate their performance to the next level, our structured programs offer something for everyone. Led by experienced coaches with a passion for teaching, our sessions are designed to sharpen skills, build confidence, and foster a love for the game.",
+        "🔹 What We Offer:",
+        "✔️ Skill Development Sessions",
+        "Focused training that targets skating, shooting, puck handling, passing, defensive play, and hockey IQ in a high-energy, positive environment.",
+        "✔️ Specialty Clinics",
+        "Position-specific training (forwards, defensemen, goalies), power skating, and battle drills — tailored for more detailed development.",
+        "✔️ Seasonal Camps",
+        "High-intensity camps during Spring Break, Summer, and Winter holidays. These camps blend skill work with fun competition and team-building activities.",
+        "🧠 Development Philosophy:",
+        "We believe in building athletes, not just hockey players. Our sessions prioritize:",
+        "Skill progression through purposeful drills",
+        "Game awareness and decision-making",
+        "Work ethic, discipline, and leadership",
+        "A positive, supportive atmosphere for all ages and levels",
+        "📍 Who Can Join?",
+        "Ages: 6 – 18",
+        "All skill levels welcome. Boys & girls divisions available",
+        "Players from all organizations encouraged to attend",
+        "Upcoming dates, times, and registration details coming soon!",
+        "🌸 Alberta Arctic Aces Spring Hockey Teams 🏒",
+        "Get ready to elevate your game this off-season with Alberta Arctic Aces Spring Hockey — a program built for competitive players who want to keep developing, stay sharp, and have fun playing high-paced, high-level hockey.",
+        "Our spring teams are more than just extra ice time — they’re a complete experience focused on skill development, team chemistry, and game performance.",
+        "✔️ Team Practices Structured, high-tempo team practices that focus on systems, skills, and game situations.",
+        "✔️ Development Sessions Incorporated skill development led by experienced coaches, covering skating, shooting, puck control, positional play, and more.",
+        "✔️ Tournament Play Participation in 2 spring tournaments (depending on team/age group) — compete against top players across the province and beyond.",
+        "✔️ Custom Jerseys & Team Apparel Professional look, elite feel — every player will receive a custom jersey, socks, and team-branded apparel.",
+        "✔️ Positive Team Environment Our coaches foster leadership, respect, and growth both on and off the ice. Players build friendships, confidence, and team pride.",
+        "Tryouts / ID Skates Coming Soon Spots are limited — keep an eye out for registration info, or message us to be added to the interest list.",
+        "Join the Aces and make this spring your breakout season.",
+        "❄️ Alberta Arctic Aces Winter Hockey Teams 🏒",
+        "The winter season is where champions are made — and at Alberta Arctic Aces, we’re building competitive, skilled, and confident athletes ready to take their game to the next level.",
+        "Our Winter Hockey Program offers a complete team experience designed for players who are serious about development, teamwork, and high-level competition throughout the traditional hockey season.",
+        "✔️ Full-Season Team Play A structured season including regular practices, exhibition games, league play (if applicable), and tournament participation.",
+        "✔️ High-Quality Practices Led by experienced and certified coaches, our practices focus on individual skills, team systems, game strategies, and conditioning.",
+        "✔️ In-Season Development Sessions Dedicated skill development built into the schedule — skating, puck control, shooting, hockey IQ, and positional training.",
+        "✔️ Tournament Participation Our teams attend select high-caliber tournaments to test their skills and compete against strong competition.",
+        "✔️ Full Team Gear Package Includes custom game jerseys, socks, practice jerseys, and branded teamwear.",
+        "✔️ Professional Coaching Staff We bring a supportive, competitive, and development-focused environment that helps players improve and grow every week.",
+        "Tryouts / ID Skates Coming Spring 2026 Spots are limited — keep an eye out for registration info, or message us to be added to the interest list.",
+        "Join the Aces and make winter your breakout season."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:49.058474"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/our-programs",
+      "status_code": 200,
+      "title": "Our Programs | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Programs"
+        }
+      ],
+      "paragraphs": [],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/21625763/u9-winter-2026-2027-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749026/u9-winter-2026-2027-goalie-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20748740/u11-winter-2026-2027-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749014/u11-winter-2026-2027-goalie-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20748742/u13-winter-2026-2027-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749035/u13-winter-2026-2027-goalie-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/22637199/2013-winter-2026-2027-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/22637220/2013-winter-2026-2027-goalie-id-skate",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/logo_albertaarcticaces-high-8gktlr.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U9 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\22489ea0b549bc9fea957af455f14ee3174f1bdcda0b47783792628517a21f19.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-vo0yul.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U9 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\095e79452ab7cf407b1d670ff54935742fedafa68dfabb7f20a2a0d8a0b59503.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-kzx4oz.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U11 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\3cd96d7eaa403d271de2b4f41d0818f40eb9f2b460eeab6355cf3cd5c8d6ced5.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-1l0yht.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U11 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\5236e9732ad5f6c3b607ca1f1934cf75bbbeb3315986ef88ecf40350fb09ad89.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-04crl4.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U13 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\2898a4996a06c7c932088db9f9139dd24084288baef7a916f51c442364d275ab.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-v1fme6.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "U13 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\420c98c548e3cef421888a92cf30ed03d03342cf71d78beabc271b1fc8baf50e.png",
+          "size_bytes": 142275
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-high.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "2013 Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\1fead6a8f41fa9f56cd4831441fb2a229a61957e92c0e87468eae74b40b1e84f.png",
+          "size_bytes": 150079
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-high-5vzjcg.png?enable-io=true&fit=bounds&width=540&height=540&quality=40",
+          "alt": "2013 Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\5ccbdb4f4696cffa7950de3252920dab3d00ac5a35e39f4169bc4202b691f507.png",
+          "size_bytes": 150079
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:50.753095"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/about-us",
+      "status_code": 200,
+      "title": "About Us | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "About Us"
+        }
+      ],
+      "paragraphs": [
+        "Founded in 2025, the Alberta Arctic Aces emerged from a shared passion for hockey and a commitment to developing young talent across Alberta. Based in Edmonton, our organization is dedicated to providing elite training, fostering community engagement, and promoting the growth of the sport throughout the province.",
+        "Our mission is to create a nurturing environment where players can excel both on and off the ice. We focus on skill development, teamwork, and sportsmanship, ensuring that each athlete reaches their full potential. By partnering with local businesses and training companies, we aim to enhance our hockey development sessions and provide top-tier resources for our players .",
+        "The Alberta Arctic Aces are more than just a hockey team; we are a community-driven organization that values the support and involvement of our members. As we continue to grow, we invite hockey enthusiasts, families, and local supporters to join us in building a strong, inclusive hockey culture. Together, we strive to make a lasting impact on the sport and inspire the next generation of hockey players"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/pexels/89/8972137.jpeg",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\962cd424e0f382b02c4f103e57e3502d54a3ea3bab971fdb09ba9fee3fab4088.jpg",
+          "size_bytes": 305094
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:54.577910"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/contact",
+      "status_code": 200,
+      "title": "Contact | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Contact us"
+        },
+        {
+          "level": 3,
+          "text": "Location"
+        }
+      ],
+      "paragraphs": [
+        "Edmonton, Alberta"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://facebook.com/profile.php?id=61578632913044&sk=about",
+          "text": "Facebook",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/25-solo-1-010-s01_img_4231-b-_01-standard.jpg",
+          "alt": "",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\f2a0f65f794176ce2aa9662f8546ef98009f96ec8dfa97b5ac22b97966bb76c8.jpg",
+          "size_bytes": 136289
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:28:58.336187"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+      "status_code": 200,
+      "title": "Terms and Conditions | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Terms and Conditions"
+        }
+      ],
+      "paragraphs": [
+        "Welcome to Alberta Arctic Aces Youth Hockey Program. By registering your child, you agree to the following terms and conditions.",
+        "1. Eligibility Players must meet the age and skill requirements for their division. Registration must be complete and paid in full before participation.",
+        "2. Code of Conduct All players, parents, and coaches must show respect, sportsmanship, and a positive attitude. Bullying, harassment, or abuse will not be tolerated and may result in removal from the program.",
+        "3. Safety and Equipment Players must wear full, CSA-approved hockey gear at all times on the ice. Parents are responsible for ensuring their child’s equipment is safe.",
+        "4. Medical & Liability Waiver All medical conditions must be disclosed at registration. Participation is at your own risk. Alberta Arctic Aces and its staff are not liable for injuries or accidents during program activities.",
+        "5. Refund Policy Fees are non-refundable unless: The program is canceled by us. No refunds for missed sessions or behavioral suspensions.",
+        "6. Cancellations & Make-Up Sessions: May be canceled due to weather, ice issues, or emergencies. Make-up sessions are not guaranteed but may be scheduled if",
+        "7. Media Release We may use photos or videos for promotional purposes (website, social media, flyers, etc.). You may opt out by contacting us in writing during registration.",
+        "8. Communication You agree to receive emails and/or text updates related to scheduling, safety, and program announcements.",
+        "9. Disciplinary Action We reserve the right to suspend or remove any participant or parent who breaches these terms. No refunds will be given in such cases.",
+        "10. Attendance and Commitment Players are expected to attend all practices, games and team events unless prior notice is given. Excessive unexcused absences may affect playing time or team status. Players must arrive on time and prepared for all scheduled activities.",
+        "11. Updates to Terms may be updated at any time. Changes will be posted on our website and communicated to registered families. By registering your child, you confirm you have read, understood, and agreed to these Terms and Conditions"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:01.324175"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/aces-team",
+      "status_code": 200,
+      "title": "Aces Team | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Beyond the ordinary"
+        }
+      ],
+      "paragraphs": [
+        "This is where our journey begins. Get to know our business and what we do, and how we're committed to quality and great service. Join us as we grow and succeed together. We're glad you're here to be a part of our story."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:03.069640"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/merchandise",
+      "status_code": 200,
+      "title": "Merchandise | Alberta Arctic Aces Hockey",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Beyond the ordinary"
+        },
+        {
+          "level": 2,
+          "text": "Menu"
+        },
+        {
+          "level": 1,
+          "text": "Beyond the ordinary"
+        }
+      ],
+      "paragraphs": [
+        "This is where our journey begins. Get to know our business and what we do, and how we're committed to quality and great service. Join us as we grow and succeed together. We're glad you're here to be a part of our story.",
+        "Behind every service we provide is a dedicated team of professionals, each bringing their unique expertise and enthusiasm to our business.",
+        "This is where our journey begins. Get to know our business and what we do, and how we're committed to quality and great service. Join us as we grow and succeed together. We're glad you're here to be a part of our story."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654551/embroidered-youth-adult-hoodies",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654570/printed-youth-adult-hoodies",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654595/embroidered-hats",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654612/printed-hats",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23669737/adult-embroidered-track-suits",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23669773/youth-embroidered-track-suit",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23670080/embroidered-toques",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23670148/embroidered-blankets",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/embroidered-high-cjlfct.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Embroidered Youth & Adult Hoodies",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\866fce4993df641cf421bd921b61afe213bb8b1c33a4022e341d052df75307ea.png",
+          "size_bytes": 481173
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/direct-to-film-high.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Printed Youth & Adult Hoodies",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\3a1c83c22ab1dd45b12e6b3a42bd3bdfc2fc674e2a58ccbd9ef49fe3ab3f3271.png",
+          "size_bytes": 452433
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/hatsembroidered-high.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Embroidered Hats",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\d9303152a3bfa088e1dcc5603a83e7c4399e5c310b7fb57f18f3ba2e0eba2556.png",
+          "size_bytes": 590120
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/hatsdtf-high.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Printed Hats",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\26aed319b779bb8a4a47cf1a9c5b50bb31675a739e0640936ccdfc9488d05824.png",
+          "size_bytes": 579818
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/image-high-h9zowl.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Adult Embroidered Track Suits",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\8543105c87e445942c1649a631e3426f73dd2d393529095ab0da62644ce0abd8.png",
+          "size_bytes": 545759
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/image-high-6fz1k5.png?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Youth Embroidered Track Suit",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\4ea91dafa512a0c90eba369fe771bab7a78a4ce594c6e43929a4d2b8c3d428f4.png",
+          "size_bytes": 644912
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/d8742080-c2a1-40fc-ad0d-6fb2d9d33af9-high.png?enable-io=true&fit=bounds&width=720&height=600&quality=40",
+          "alt": "Embroidered Toques",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\1a6252e909175f3e8dffddfd8caef38d63dee13885d84bce184b8e837bbe95d2.png",
+          "size_bytes": 591391
+        },
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_1373-high.jpg?enable-io=true&fit=bounds&width=720&height=720&quality=40",
+          "alt": "Embroidered Blankets",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\a7190b01f4f8d7a655c5124df8fab48a9628346a490711afc224a8e2f3c75034.jpg",
+          "size_bytes": 34333
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:04.757286"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/wishlist",
+      "status_code": 200,
+      "title": "Wishlist",
+      "meta_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Wishlist"
+        }
+      ],
+      "paragraphs": [
+        "Your wishlist is empty."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:10.499815"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/21625763/u9-winter-2026-2027-id-skate",
+      "status_code": 200,
+      "title": "U9 - Winter 2026-2027 ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U9 - Winter 2026-2027 ID Skate\nAugust 9th\nCallingwood Arena\n3:30pm - 4:30pm\nJoin us for the Winter ID Skate, where athletes in or entering into U9 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate.&nbsp;",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U9 - Winter 2026-2027 ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U9 - Winter 2026-2027 ID Skate",
+        "August 9th",
+        "Callingwood Arena",
+        "3:30pm - 4:30pm",
+        "Join us for the Winter ID Skate, where athletes in or entering into U9 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/21625763/u9-winter-2026-2027-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/logo_albertaarcticaces-high-8gktlr.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/logo_albertaarcticaces-standard-ur120o.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U9 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\3cb9ba90fac89ec737a97db2dc5addfe73a16d822496a291d81085b96877828a.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:11.974779"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/20749026/u9-winter-2026-2027-goalie-id-skate",
+      "status_code": 200,
+      "title": "U9 - Winter 2026-2027 Goalie ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U9 - Winter 2026-2027 Goalie ID Skate\nMay 29th\nGFL Twin Arena, Devon.\n6:30pm - 7:30pm\nThis specialized ID skate is designed for goaltenders in or entering into U9 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U9 - Winter 2026-2027 Goalie ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U9 - Winter 2026-2027 Goalie ID Skate",
+        "May 29th",
+        "GFL Twin Arena, Devon.",
+        "6:30pm - 7:30pm",
+        "This specialized ID skate is designed for goaltenders in or entering into U9 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749026/u9-winter-2026-2027-goalie-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-vo0yul.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-standard-57dcyl.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U9 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\4ae892d5e82b8106899aef67daf1abe2b0ed233eea99b8d74c5b76226ac81df8.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:13.859275"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/20748740/u11-winter-2026-2027-id-skate",
+      "status_code": 200,
+      "title": "U11 - Winter 2026-2027 ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U11 - Winter 2026-2027 ID Skate\nJune 22nd\nClaireview Arena\n6:45pm - 7:45pm\nJoin us for the Spring ID Skate, where athletes in or entering into U11 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate.&nbsp;",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U11 - Winter 2026-2027 ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U11 - Winter 2026-2027 ID Skate",
+        "June 22nd",
+        "Claireview Arena",
+        "6:45pm - 7:45 pm",
+        "Join us for the Spring ID Skate, where athletes in or entering into U11 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20748740/u11-winter-2026-2027-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-kzx4oz.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-standard-peih3m.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U11 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\f09657597f6d739d3a4b4b097a7861c3b328d47647ff1ff537bdbce0432af3d0.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:15.854502"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/20749014/u11-winter-2026-2027-goalie-id-skate",
+      "status_code": 200,
+      "title": "U11 - Winter 2026-2027 Goalie ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U11 - Winter 2026-2027 Goalie ID Skate\nMay 22nd\nGFL Twin Arena, Devon.\n6:30pm - 7:30pm\nThis specialized ID skate is designed for goaltenders in or entering into U11 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U11 - Winter 2026-2027 Goalie ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U11 - Winter 2026-2027 Goalie ID Skate",
+        "May 22nd",
+        "GFL Twin Arena, Devon.",
+        "6:30pm - 7:30pm",
+        "This specialized ID skate is designed for goaltenders in or entering into U11 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749014/u11-winter-2026-2027-goalie-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-1l0yht.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-standard-sxyv0v.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U11 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\356813fae05af58fc36b205cc5f80ee4b2c15f04991cd12d216e298ca3e1f40c.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:17.776506"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/20748742/u13-winter-2026-2027-id-skate",
+      "status_code": 200,
+      "title": "U13 - Winter 2026-2027 ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U13 - Winter 2026-2027 ID Skate\nAugust 7th \nDevon GFL Arena.\n7:15pm - 8:15pm\nJoin us for the Spring ID Skate, where athletes in or entering into U13 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate.&nbsp;",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U13 - Winter 2026-2027 ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U13 - Winter 2026-2027 ID Skate",
+        "August 7th",
+        "Devon GFL Arena.",
+        "7:15pm - 8:15pm",
+        "Join us for the Spring ID Skate, where athletes in or entering into U13 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20748742/u13-winter-2026-2027-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-04crl4.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-standard-hwgb5d.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U13 - Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\15c727c2d78e9fd83dba827215d4701af4ab015e70a6f096aa73333af69fedd4.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:19.776530"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/20749035/u13-winter-2026-2027-goalie-id-skate",
+      "status_code": 200,
+      "title": "U13 - Winter 2026-2027 Goalie ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "U13 - Winter 2026-2027 Goalie ID Skate\nJuly 6th\nCallingwood Arena.\n6:30pm - 7:30pm\nThis specialized ID skate is designed for goaltenders in or entering into U13 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!",
+      "headings": [
+        {
+          "level": 1,
+          "text": "U13 - Winter 2026-2027 Goalie ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "U13 - Winter 2026-2027 Goalie ID Skate",
+        "July 6th",
+        "Callingwood Arena.",
+        "6:30pm - 7:30pm",
+        "This specialized ID skate is designed for goaltenders in or entering into U13 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/20749035/u13-winter-2026-2027-goalie-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-high-v1fme6.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/img_0002-standard-g8rbsj.png?enable-io=true&enable=upscale&width=600",
+          "alt": "U13 - Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\012344803b59fa59fdb5c321b3d3006e5d477e7b51414ffc5c9cf94649fd4155.png",
+          "size_bytes": 233224
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:21.511150"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/22637199/2013-winter-2026-2027-id-skate",
+      "status_code": 200,
+      "title": "2013 Winter 2026-2027 ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "2013 - Winter 2026-2027 ID Skate\nMay 24th\nGFL Twin Arena, Devon.\n5:30pm - 6:30pm\nJoin us for the Spring ID Skate, where athletes born in 2013 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "2013 Winter 2026-2027 ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "2013 - Winter 2026-2027 ID Skate",
+        "May 24th",
+        "GFL Twin Arena, Devon.",
+        "5:30pm - 6:30pm",
+        "Join us for the Spring ID Skate, where athletes born in 2013 will have the opportunity to showcase their skills on the ice. This session is designed to identify and evaluate young talent in a fun, supportive environment. Coaches will be observing skating ability, hockey sense, and overall potential as part of our ongoing development pathway. All players are encouraged to come ready to work hard and enjoy the skate."
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/22637199/2013-winter-2026-2027-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-high.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-standard.png?enable-io=true&enable=upscale&width=600",
+          "alt": "2013 Winter 2026-2027 ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\f59bb11b0f2bce9de415b1caa31911a1736cc713ddab888b9bef160618dd28c8.png",
+          "size_bytes": 177202
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:23.634072"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/22637220/2013-winter-2026-2027-goalie-id-skate",
+      "status_code": 200,
+      "title": "2013 Winter 2026-2027 Goalie ID Skate | Alberta Arctic Aces Hockey",
+      "meta_description": "2013 - Winter 2026-2027 Goalie ID Skate\nMay 24th\nGFL Twin Arena, Devon.\n5:30pm - 6:30pm\nThis specialized ID skate is designed for goaltenders born in 2013 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!",
+      "headings": [
+        {
+          "level": 1,
+          "text": "2013 Winter 2026-2027 Goalie ID Skate"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "2013 - Winter 2026-2027 Goalie ID Skate",
+        "May 24th",
+        "GFL Twin Arena, Devon.",
+        "5:30pm - 6:30pm",
+        "This specialized ID skate is designed for goaltenders born in 2013 looking to showcase their skills for potential placement on spring teams. Goalies will be evaluated on fundamentals, positioning, athleticism, and game-read ability in a supportive, high-tempo environment. Come ready to compete and show what you can bring to the crease!"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/22637220/2013-winter-2026-2027-goalie-id-skate",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-high-5vzjcg.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/albertaarcticaceslogo-standard-ask825.png?enable-io=true&enable=upscale&width=600",
+          "alt": "2013 Winter 2026-2027 Goalie ID Skate",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\95c9108bcc33e0e22236597ab465a4e007ade2c977951c26402dd8aee0daea8d.png",
+          "size_bytes": 177202
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:25.727602"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/23654551/embroidered-youth-adult-hoodies",
+      "status_code": 200,
+      "title": "Embroidered Youth & Adult Hoodies | Alberta Arctic Aces Hockey",
+      "meta_description": "Stay warm while showcasing your style with our premium embroidered hoodies!&nbsp;\nAvailable Standard Colors:\n\n👕 Denim Blue\n👕 Navy Blue\n👕 Black\n\nLooking for a different color? No problem! We can embroider on a wide variety of hoodie colors. Simply let us know your preferred color in the Request section when placing your order, and we'll do our best to accommodate your request.\nEvery hoodie is embroidered with precision for a durable, professional finish that lasts.\nHave a custom idea? Leave the details in the Request section, and we'll work with you to bring your vision to life!\n** LAST NAMES AND NUMBERS ON SLEEVES WILL BE PRINTED NOT EMBROIDERY. LAST NAME AND NUMBERS ON BACK WILL BE EMBROIDERY**",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Embroidered Youth & Adult Hoodies"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "Stay warm while showcasing your style with our premium embroidered hoodies!",
+        "Available Standard Colors:",
+        "Looking for a different color? No problem! We can embroider on a wide variety of hoodie colors. Simply let us know your preferred color in the Request section when placing your order, and we'll do our best to accommodate your request.",
+        "Every hoodie is embroidered with precision for a durable, professional finish that lasts.",
+        "Have a custom idea? Leave the details in the Request section, and we'll work with you to bring your vision to life!",
+        "** LAST NAMES AND NUMBERS ON SLEEVES WILL BE PRINTED NOT EMBROIDERY. LAST NAME AND NUMBERS ON BACK WILL BE EMBROIDERY**"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654551/embroidered-youth-adult-hoodies",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/embroidered-high-cjlfct.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/embroidered-standard-agd8ko.png?enable-io=true&enable=upscale&width=600",
+          "alt": "Embroidered Youth & Adult Hoodies",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\ed1f50c1aea78ca4b0173ee2b4b88c79696483a06390ba5d9745be8d4526e392.png",
+          "size_bytes": 349024
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:28.060325"
+    },
+    {
+      "url": "https://www.albertaarcticaceshockey.com/product/23654570/printed-youth-adult-hoodies",
+      "status_code": 200,
+      "title": "Printed Youth & Adult Hoodies | Alberta Arctic Aces Hockey",
+      "meta_description": "Stay warm while showcasing your style with our premium printed hoodies!\nAvailable Standard Colors:\n\n👕 Denim Blue\n👕 Navy Blue\n👕 Black\n\nLooking for a different color? No problem! We can embroider on a wide variety of hoodie colors. Simply let us know your preferred color in the Request section when placing your order, and we'll do our best to accommodate your request.\nEvery hoodie is printed with precision for a durable, professional finish that lasts.\nHave a custom idea? Leave the details in the Request section, and we'll work with you to bring your vision to life!\n** LAST NAMES AND NUMBERS ON SLEEVES/BACK WILL BE PRINTED NOT EMBROIDERY. **",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Printed Youth & Adult Hoodies"
+        }
+      ],
+      "paragraphs": [
+        "Thanks! You'll receive an email when this product is back in stock.",
+        "Let me know when this product is back in stock.",
+        "Something went wrong, please try again.",
+        "Stay warm while showcasing your style with our premium printed hoodies!",
+        "Available Standard Colors:",
+        "Looking for a different color? No problem! We can embroider on a wide variety of hoodie colors. Simply let us know your preferred color in the Request section when placing your order, and we'll do our best to accommodate your request.",
+        "Every hoodie is printed with precision for a durable, professional finish that lasts.",
+        "Have a custom idea? Leave the details in the Request section, and we'll work with you to bring your vision to life!",
+        "** LAST NAMES AND NUMBERS ON SLEEVES/BACK WILL BE PRINTED NOT EMBROIDERY. **"
+      ],
+      "links": [
+        {
+          "url": "https://www.albertaarcticaceshockey.com/product/23654570/printed-youth-adult-hoodies",
+          "text": "Skip to main content",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/",
+          "text": "Alberta Arctic Aces Hockey",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/cart",
+          "text": "",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/services",
+          "text": "Services",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/our-programs",
+          "text": "Our Programs",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/about-us",
+          "text": "About Us",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/contact",
+          "text": "Contact",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/terms-and-conditions",
+          "text": "Terms and Conditions",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/aces-team",
+          "text": "Aces Team",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/merchandise",
+          "text": "Merchandise",
+          "is_external": false
+        },
+        {
+          "url": "https://www.albertaarcticaceshockey.com/wishlist",
+          "text": "0 Wishlist",
+          "is_external": false
+        },
+        {
+          "url": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/direct-to-film-high.png",
+          "text": "",
+          "is_external": true
+        },
+        {
+          "url": "https://www.webador.com",
+          "text": "Webador",
+          "is_external": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://primary.jwwb.nl/public/r/j/o/temp-igkwpcyazidhxotiphab/direct-to-film-standard.png?enable-io=true&enable=upscale&width=600",
+          "alt": "Printed Youth & Adult Hoodies",
+          "local_path": "data\\images\\9b39492d-9398-486c-9ee4-ed0b5419ab20\\3c8f24b4512cb0b2ff1ab10bc568153160a03bae2d69e27915cbed62a429543c.png",
+          "size_bytes": 329086
+        }
+      ],
+      "tables": [],
+      "scraped_at": "2026-08-30T12:29:30.155216"
+    }
+  ],
+  "errors": []
+}

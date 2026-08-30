@@ -1,0 +1,135 @@
+{
+  "job_id": "7fb49f98-86e9-4ed5-b71c-fe6a60e9f4ea",
+  "target_url": "http://127.0.0.1:8000/",
+  "status": "completed",
+  "metrics": {
+    "pages_scraped": 1,
+    "pages_queued": 0,
+    "images_downloaded": 0,
+    "links_found": 0,
+    "errors_count": 0,
+    "duration_seconds": 1.35
+  },
+  "pages": [
+    {
+      "url": "http://127.0.0.1:8000/",
+      "status_code": 200,
+      "title": "Web Scraper — Website Crawler & Content Miner",
+      "meta_description": "High-performance asynchronous website crawler and HTML scraper dashboard.",
+      "content_blocks": [
+        {
+          "block_type": "heading",
+          "text": "Web Scraper",
+          "level": 1,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        },
+        {
+          "block_type": "paragraph",
+          "text": "Structured Website Crawler & Content Explorer",
+          "level": null,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        },
+        {
+          "block_type": "heading",
+          "text": "Target Website Scraper",
+          "level": 2,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        },
+        {
+          "block_type": "heading",
+          "text": "Website Content Explorer",
+          "level": 2,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        },
+        {
+          "block_type": "heading",
+          "text": "Scraped Pages",
+          "level": 3,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        },
+        {
+          "block_type": "paragraph",
+          "text": "Web Scraper Engine © 2026 • Asynchronous Python 3.12 + FastAPI + Vanilla Dashboard",
+          "level": null,
+          "src": null,
+          "alt": null,
+          "local_path": null,
+          "size_bytes": null,
+          "url": null,
+          "filename": null,
+          "extension": null,
+          "headers": [],
+          "rows": []
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Web Scraper"
+        },
+        {
+          "level": 2,
+          "text": "Target Website Scraper"
+        },
+        {
+          "level": 2,
+          "text": "Website Content Explorer"
+        },
+        {
+          "level": 3,
+          "text": "Scraped Pages"
+        }
+      ],
+      "paragraphs": [
+        "Structured Website Crawler & Content Explorer",
+        "Web Scraper Engine © 2026 • Asynchronous Python 3.12 + FastAPI + Vanilla Dashboard"
+      ],
+      "links": [],
+      "images": [],
+      "documents": [],
+      "tables": [],
+      "scraped_at": "2026-08-30T13:26:35.060634"
+    }
+  ],
+  "errors": []
+}

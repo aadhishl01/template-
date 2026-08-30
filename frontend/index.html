@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Scraper — Website Crawler & Content Miner</title>
+  <meta name="description" content="High-performance asynchronous website crawler and HTML scraper dashboard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-background"></div>
+
+  <div class="layout-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Web Scraper</h1>
+          <p class="subtitle">Structured Website Crawler & Content Explorer</p>
+        </div>
+      </div>
+      <div class="server-status" id="server-status">
+        <span class="status-dot online"></span>
+        <span class="status-text">Server Ready</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Crawl Control Panel -->
+      <section class="card glass-panel control-card">
+        <h2 class="section-title">Target Website Scraper</h2>
+        <form id="crawl-form">
+          <div class="input-group">
+            <div class="url-input-wrapper">
+              <span class="input-icon">🌐</span>
+              <input 
+                type="url" 
+                id="target-url" 
+                placeholder="https://example.com" 
+                required 
+                autocomplete="off"
+              >
+            </div>
+            <button type="submit" id="start-btn" class="btn btn-primary">
+              <span class="btn-text">Start Scraping</span>
+              <span class="btn-spinner hidden"></span>
+            </button>
+            <button type="button" id="cancel-btn" class="btn btn-danger hidden">
+              Cancel Job
+            </button>
+          </div>
+
+          <!-- Advanced Options Toggle -->
+          <details class="advanced-options">
+            <summary>Advanced Crawle Settings & Scope</summary>
+            <div class="options-grid">
+              <div class="field">
+                <label for="max-pages">Max Pages</label>
+                <input type="number" id="max-pages" value="25" min="1" max="500">
+              </div>
+              <div class="field">
+                <label for="max-depth">Max Depth</label>
+                <input type="number" id="max-depth" value="3" min="0" max="20">
+              </div>
+              <div class="field">
+                <label for="request-delay">Request Delay (Seconds)</label>
+                <input type="number" id="request-delay" value="0.5" min="0" max="5" step="0.1">
+              </div>
+              <div class="field checkbox-field">
+                <label for="allow-subdomains">
+                  <input type="checkbox" id="allow-subdomains">
+                  Include Subdomains
+                </label>
+              </div>
+              <div class="field checkbox-field">
+                <label for="allow-private-ips">
+                  <input type="checkbox" id="allow-private-ips" checked>
+                  Allow Localhost (127.0.0.1)
+                </label>
+              </div>
+            </div>
+          </details>
+        </form>
+
+        <div id="error-message" class="alert alert-danger hidden"></div>
+      </section>
+
+      <!-- Metrics & Live Progress -->
+      <section id="metrics-section" class="metrics-grid hidden">
+        <div class="metric-card glass-panel">
+          <div class="metric-label">Pages Scraped</div>
+          <div class="metric-value" id="metric-pages">0</div>
+          <div class="metric-sub" id="metric-queued">0 in queue</div>
+        </div>
+
+        <div class="metric-card glass-panel">
+          <div class="metric-label">Images Downloaded</div>
+          <div class="metric-value accent-cyan" id="metric-images">0</div>
+          <div class="metric-sub">Raster Header Validated</div>
+        </div>
+
+        <div class="metric-card glass-panel">
+          <div class="metric-label">Links Discovered</div>
+          <div class="metric-value accent-violet" id="metric-links">0</div>
+          <div class="metric-sub">Internal & External</div>
+        </div>
+
+        <div class="metric-card glass-panel">
+          <div class="metric-label">Duration / Errors</div>
+          <div class="metric-value" id="metric-duration">0s</div>
+          <div class="metric-sub accent-pink" id="metric-errors">0 errors</div>
+        </div>
+      </section>
+
+      <!-- Progress Bar -->
+      <div id="progress-container" class="progress-wrapper hidden">
+        <div class="progress-header">
+          <span id="job-status-badge" class="badge badge-queued">QUEUED</span>
+          <span id="progress-text">Initializing crawl workers...</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progress-bar-fill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <!-- Results View -->
+      <section id="results-section" class="results-container hidden">
+        <div class="results-header">
+          <h2>Website Content Explorer</h2>
+          <div class="results-actions">
+            <button id="download-json-btn" class="btn btn-secondary">
+              📥 Download Full JSON Data
+            </button>
+          </div>
+        </div>
+
+        <div class="results-tabs">
+          <button class="tab-btn active" data-tab="explorer-tab">📄 Pages (<span id="pages-count">0</span>)</button>
+          <button class="tab-btn" data-tab="errors-tab">⚠️ Errors (<span id="errors-count">0</span>)</button>
+        </div>
+
+        <!-- Multi-Page Explorer Tab -->
+        <div class="tab-content" id="explorer-tab">
+          <div class="explorer-layout">
+            <!-- Sidebar with list of pages (Home, About Us, Services, etc.) -->
+            <aside class="pages-sidebar">
+              <div class="sidebar-header">
+                <h3>Scraped Pages</h3>
+                <span class="text-muted text-sm">Select to inspect</span>
+              </div>
+              <div id="pages-nav-list" class="pages-nav-list"></div>
+            </aside>
+
+            <!-- Detailed View Panel for Selected Page -->
+            <article class="page-detail-viewer" id="page-detail-viewer">
+              <div class="empty-state">Select a page from the sidebar to inspect its content</div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Errors Tab -->
+        <div class="tab-content hidden" id="errors-tab">
+          <div id="errors-list" class="errors-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>Web Scraper Engine &copy; 2026 • Asynchronous Python 3.12 + FastAPI + Vanilla Dashboard</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
