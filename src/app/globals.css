@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #C2272D;
+  --primary-hover: #A01F25;
+  --primary-light: #FDE8E9;
+  --secondary: #0B1B33;
+  --secondary-light: #142A4A;
+  --accent: #E5A823;
+  --bg-main: #081220;
+  --surface: #0E223D;
+  --surface-card: #132C4F;
+  --surface-hover: #1B3A64;
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --font-heading: var(--font-oswald), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-hover);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Utility Animations & Accents */
+.theme-bold .athletic-stripe {
+  border-left: 4px solid var(--primary);
+}
+
+.theme-classic .athletic-stripe {
+  border-bottom: 2px solid var(--primary);
+}
+
+.theme-minimal .athletic-stripe {
+  border-left: 3px solid var(--primary);
+}
+
+.glow-hover {
+  transition: all 0.25s ease;
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px -5px var(--primary);
+  border-color: var(--primary);
+}
+
+/* Glassmorphism */
+.glass-header {
+  background-color: rgba(11, 27, 51, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+  background-color: var(--surface-card);
+  backdrop-filter: blur(8px);
+}
+
+/* Table Responsive Horizontal Scroll */
+.sports-table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Live Score Pulse Indicator */
+@keyframes pulse-live {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.15); }
+}
+
+.live-indicator {
+  animation: pulse-live 1.8s infinite ease-in-out;
+}
